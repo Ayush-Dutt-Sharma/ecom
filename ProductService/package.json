@@ -1,0 +1,14 @@
+{
+  "name": "capstone_project",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm start"
+  },
+  "author": "Ayush Dutt Sharma",
+  "license": "ISC"
+}
